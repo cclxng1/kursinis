@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.test.fxControllers.MainForm">
+   <children>
+      <TabPane layoutX="5.0" layoutY="5.0" prefHeight="389.0" prefWidth="591.0" tabClosingPolicy="UNAVAILABLE">
+        <tabs>
+          <Tab text="User managment">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <TableView layoutY="7.0" prefHeight="282.0" prefWidth="600.0">
+                          <columns>
+                            <TableColumn prefWidth="75.0" text="Id" />
+                            <TableColumn prefWidth="75.0" text="Login" />
+                              <TableColumn prefWidth="75.0" text="Password" />
+                              <TableColumn prefWidth="75.0" text="Name" />
+                              <TableColumn prefWidth="75.0" text="Surname" />
+                              <TableColumn prefWidth="75.0" text="Action" />
+                              <TableColumn prefWidth="75.0" text="Order history" />
+                          </columns>
+                        </TableView>
+                        <Button layoutX="242.0" layoutY="309.0" mnemonicParsing="false" text="Create new user" />
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+          <Tab text="Restaurant orders">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <ListView prefHeight="362.0" prefWidth="200.0" />
+                        <ComboBox layoutX="209.0" layoutY="23.0" prefWidth="150.0" />
+                        <ComboBox layoutX="209.0" layoutY="77.0" prefWidth="150.0" />
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+            <Tab text="Menu">
+              <content>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <ListView layoutX="6.0" layoutY="17.0" prefHeight="342.0" prefWidth="211.0" />
+                        <Label layoutX="6.0" text="My menu:" />
+                        <ComboBox layoutX="251.0" layoutY="18.0" prefWidth="150.0" />
+                     </children>
+                  </AnchorPane>
+              </content>
+            </Tab>
+        </tabs>
+      </TabPane>
+   </children>
+</AnchorPane>
